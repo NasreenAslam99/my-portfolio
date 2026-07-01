@@ -1,8 +1,7 @@
 import { useEffect, useState, useRef } from 'react'
 import photo from "../photo/photo.jpg";
 
-const roles = ['Frontend Developer', 'Angular Specialist', 'React Developer', 'UI Engineer']
-
+const roles = ['Full Stack Developer', 'Java & Spring Boot Dev', 'Angular & React Expert', 'UI/UX Engineer']
 function Particles() {
   const canvasRef = useRef(null)
   useEffect(() => {
@@ -104,9 +103,9 @@ export default function Hero() {
           </div>
 
           <p style={{ color: '#888', lineHeight: 1.9, marginBottom: '40px', fontSize: '0.98rem' }}>
-            Frontend Developer with <span style={{ color: '#a855f7', fontWeight: 600 }}>1+ years of experience</span> building
-            responsive web & mobile UIs using <span style={{ color: '#ec4899', fontWeight: 600 }}>Angular, React & TypeScript</span>.
-            Passionate about clean code and seamless user experiences.
+            Full Stack Developer with <span style={{ color: '#a855f7', fontWeight: 600 }}>1+ years of experience</span> building
+            end-to-end web applications using <span style={{ color: '#ec4899', fontWeight: 600 }}>Java, Spring Boot, Angular & React</span>.
+            Passionate about clean architecture and seamless user experiences.
           </p>
 
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap', marginBottom: '48px' }}>
@@ -131,8 +130,7 @@ export default function Hero() {
           </div>
 
           <div style={{ display: 'flex', gap: '36px' }}>
-            {[['1+', 'Year Experience'], ['2+', 'Projects Built'], ['10+', 'Technologies']].map(([num, label]) => (
-              <div key={label}>
+           {[['1+', 'Year Experience'], ['5+', 'Projects Built'], ['15+', 'Technologies']].map(([num, label]) => (  <div key={label}>
                 <div style={{ fontSize: '1.8rem', fontWeight: 800, background: 'linear-gradient(135deg, #a855f7, #ec4899)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>{num}</div>
                 <div style={{ color: '#555', fontSize: '0.72rem', letterSpacing: '1px', textTransform: 'uppercase' }}>{label}</div>
               </div>
@@ -197,16 +195,17 @@ export default function Hero() {
             fontWeight: 700, color: '#fff', letterSpacing: '1px',
             boxShadow: '0 0 20px rgba(168,85,247,0.6)',
             animation: 'float 3s ease-in-out infinite 1s'
-          }}>✦ Frontend Dev</div>
+          }}>✦ Full Stack Dev</div>
 
           {/* floating tech pills */}
+         {/* floating tech pills */}
           <div style={{
             position: 'absolute', top: '40px', right: '-10px', zIndex: 3,
             background: 'rgba(10,10,20,0.9)', border: '1px solid rgba(168,85,247,0.4)',
             padding: '8px 14px', borderRadius: '12px', fontSize: '0.75rem',
             color: '#a855f7', fontWeight: 600, boxShadow: '0 0 15px rgba(168,85,247,0.3)',
             animation: 'float 3.5s ease-in-out infinite 0.5s'
-          }}>⚛️ React.js</div>
+          }}>☕ Java & Spring Boot</div>
 
           <div style={{
             position: 'absolute', top: '120px', left: '-20px', zIndex: 3,
@@ -214,7 +213,7 @@ export default function Hero() {
             padding: '8px 14px', borderRadius: '12px', fontSize: '0.75rem',
             color: '#ec4899', fontWeight: 600, boxShadow: '0 0 15px rgba(236,72,153,0.3)',
             animation: 'float 4s ease-in-out infinite 1.5s'
-          }}>🅰️ Angular</div>
+          }}>🅰️ Angular & React</div>
         </div>
       </div>
     </section>

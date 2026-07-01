@@ -53,7 +53,7 @@ export default function Footer() {
             marginBottom: '14px'
           }}
         >
-          Frontend Developer • Angular • React • UI/UX Lover ✨
+          Full Stack Developer • Angular • React • Java ✨
         </p>
 
         {/* LINKS (optional but premium touch) */}
